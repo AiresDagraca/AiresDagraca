@@ -2,7 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=WordPress+Plugin+Developer;Building+Threadline+%26+Formline;Learning+C%2B%2B+%2B+Unreal+Engine" />
 </p>
 
-[![Skills](https://skillicons.dev/icons?i=php,wordpress,js,html,css,mysql,cpp,unreal)](https://skillicons.dev)
 # Hi, I'm Aires Dagraca 👋
 
 **WordPress developer & plugin author** with 15 years of experience building websites, themes and plugins. I like making tools that are clean, lightweight and easy to use, for site owners and for the developers who build their sites.
@@ -15,14 +14,8 @@ Right now I'm building a new family of modern WordPress plugins and learning **C
 
 ## 🧰 What I Work With
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+[![Skills](https://skillicons.dev/icons?i=php,wordpress,js,html,css,mysql,cpp,unreal)](https://skillicons.dev)
+
 
 - **WordPress:** plugin architecture, hooks and filters, custom post types, custom database tables, REST API, admin UI
 - **Front end:** JavaScript, HTML, CSS, responsive layouts that work across themes
