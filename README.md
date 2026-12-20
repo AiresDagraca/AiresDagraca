@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=WordPress+Plugin+Developer;Building+Threadline+%26+Formline;Learning+C%2B%2B+%2B+Unreal+Engine" />
-</p>
 
 # Hi, I'm Aires Dagraca 👋
 
