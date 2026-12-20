@@ -90,9 +90,9 @@ I've created **about 30 plugins and sections** for the PageLines Platform 5 fram
 - 🌐 Website: **airesdagraca.dev** *(in development)*
 - <img src="https://cdn.simpleicons.org/wordpress/21759B" width="14"> WordPress.org: [airesdagraca](https://profiles.wordpress.org/airesdagraca/)
 ---
-
+<!--
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AiresDagraca&show_icons=true&hide_border=true" alt="GitHub stats" />
 </p>
-
+-->
 <p align="center"><i>Thanks for stopping by! ⭐ Star a repo if you find it useful.</i></p>
